@@ -1,5 +1,5 @@
-**# Welcome to the t08 wiki!**
+**Welcome to the t08 wiki!**
 
 ***
 
-**## Sprint 1**
+**Sprint 1**
