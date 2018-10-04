@@ -69,3 +69,5 @@
 * ATrip
 * Vehicle
 
+### Other
+* indentation fix (Jeffery Tang) _#50_
