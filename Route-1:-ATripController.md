@@ -74,7 +74,8 @@
 
 ## `POST` changeTripStatus
 * User story:
-  * As a driver, I would to change my trip's status so _______.
+  * As a driver, I would to change my trip's status so that the system knows what the status is.
+  * Trip Status: 0 - Ongoing, 1 - Planned, 2 - Completed
 * http mapping: `/api/trip/status`
 * Returns
   * "User or trip does not exist." OR
