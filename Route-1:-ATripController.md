@@ -74,7 +74,7 @@
 
 ## `POST` changeTripStatus
 * User story:
-  * As a driver, I would to change my trip's status so that the system knows what the status is.
+  * As a driver, I would like to change my trip's status so that the system knows what the status is.
   * Trip Status: 0 - Ongoing, 1 - Planned, 2 - Completed
 * http mapping: `/api/trip/status`
 * Returns
@@ -124,3 +124,19 @@ User story:
 | ----------- |:-----:|:-------------:|
 |username   |String | username|
 |password   |String |password|
+
+## `POST` findTrip
+* User story:
+  * As a user, I would like to find a trip so that I can take it.
+* http mapping: `/api/trip/find`
+* Returns
+  * a list of trip IDs
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|startloc    |String|trip's start location|
+|stop   |String |stops in the trip|
+|startdate   |Integer |trip's start date|
+|enddate   |Integer |trip's end location|
+|vehtype   |String |type of vehicle used on trip|
+|max cost   |Double|maximum cost of trip|
