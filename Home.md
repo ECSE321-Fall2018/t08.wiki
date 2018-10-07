@@ -11,28 +11,28 @@
 * Heroku guide
 
 **Wiki** (Tianhan Jiang) _#51, #53_
-* description and tag
+* Description and tag
 
-**Issues organisation and filing**
-* maintenance of issues (Helene My& Lyon Zhao) _#10 ~ #12, #15, #18, #19, #31 ~ #38, #6 ~ #92_
+**Issues Organization and Filing**
+* Maintenance of issues (Helene Ma Yang & Lyon Zhao) _#10 ~ #12, #15, #18, #19, #31 ~ #38, #6 ~ #92_
 
 **Project** (Tianhan Jiang) _#102_
 * Tabs for facilitated view
 
 ** User Stories** (Helene M) _#96_
 
-### Set up and initialization (Cyril Yared)
+### Set up and Initialization (Cyril Yared)
 * Springboot dependencies _#6_
-* travis CI and Heroku deployment _#3_
+* ravis CI and Heroku deployment _#3_
 * POM.xml for Maven (adding PostGres dependency) _#4_
 
-### Domain model design with UML lab (class diagram)
+### Domain Model Design with UML Lab (class diagram)
 * class diagram drawn following directives from requirements pdf of sprint 1 (Tianhan Jiang) _#10, #22_
 * generate code from diagram and implement fixes (Tianhan Jiang) _#14_
-* simplification of class diagram, reduced to 3 entities (Lyon zhao) _#75_
-* formatting entities (Helene My) _#63_
+* simplification of class diagram, reduced to 3 entities (Lyon Zhao) _#75_
+* formatting entities (Helene Ma Yang) _#63_
 
-### Organizing repository
+### Organizing Repository
 * RESTful (Cyril Yared) _#39_
 * building entity repository (Cyril Yared) _#43_
 
@@ -41,16 +41,16 @@
 * ATrip (Tianhan Jiang) _#52_
 * Vehicle (Tianhan Jiang) _#58_
 
-### JPA annotations for database
+### JPA Annotations for Database
 * For all entities (Lyon Zhao)
 
-### Controller methods
+### Controller Methods
 **User** 
 * createUser (Cyril Yared) _#44, #45, #100_
 * getUser (Lyon Zhao) _#90_
 * updateUser(Cyril Yared) _#101_
 * findUser (Cyril Yared) _#101_
-* code review (Helene My) _#95_
+* Code Review (Helene Ma Yang) _#95_
 
 **ATrip**
 * createTrip (Tianhan Jiang) _#52_
@@ -64,10 +64,10 @@
 * String Tokenizer (Yun Hao Hu) _#99_
 * String Concatenator (Yun Hao Hu) _#99_
 
-### Unit tests
+### Unit Tests
 * User (Cyril Yared) _#56, #101_
 * ATrip
 * Vehicle
 
 ### Other
-* indentation fix (Jeffery Tang) _#50_
+* Indentation fix (Jeffery Tang) _#50_
