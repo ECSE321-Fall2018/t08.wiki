@@ -1,4 +1,4 @@
-# **ATrip Controller**
+# **ATripController**
 
 ## `POST` createTrip
 * http mapping: `/api/trip/createtrip`
