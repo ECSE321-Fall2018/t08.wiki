@@ -3,7 +3,7 @@
 ## `POST` createUser
 * User story:
   * As an user, I would like to be able to create an account in order to use the application. 
-* HTTP mapping: `/api/user/createUser`
+* HTTP mapping: `/api/user/create`
 * Returns
   * success: "{role} {userName} created."
   * fail: "{role} {userName} could not be created, select a new username and make sure your email has not been used before."
@@ -19,7 +19,7 @@
 ## `POST` updateUser
 * User story:
   * As an user, I would like to update my profile so that I can change my credentials/role.
-* http mapping: `/api/user/updateUser`
+* http mapping: `/api/user/update`
 * Returns
   * updated user
 
