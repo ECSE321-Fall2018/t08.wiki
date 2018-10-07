@@ -29,7 +29,8 @@
 |email|String |user's email adress|
 |name      |String    |user's name|
 |role        |String |passenger, driver, or administrator|
-|password   |String |user's password|
+|oldpass   |String |user's password|
+|newpass   |String |user's new password|
 
 ## `POST` authenticateUser
 * User story:
