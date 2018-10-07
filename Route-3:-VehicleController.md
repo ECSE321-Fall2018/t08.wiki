@@ -3,7 +3,7 @@
 ## `POST` createVehicle
 * User story:
   * As a driver, I would like to give passengers details about my vehicle to ensure they can recognize the correct vehicle.
-* http mapping: `/api/vehicle/createvehicle`
+* http mapping: `/api/vehicle/create`
 * Returns
   * success: "{model} created!"
   * fail: "Vehicle could not be created. Please verify credentials."
@@ -22,7 +22,7 @@
   * As a user, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
 * http mapping: `/api/vehicles/{id}`
 * Returns
-  * ID's corresponding vehicle
+  * Vehicle object
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
