@@ -10,8 +10,9 @@
 * Maven testing 
 * Heroku guide
 
-**Wiki** (Tianhan Jiang) _#51, #53_
-* Description and tag
+**Wiki** 
+* Description and tag (Tianhan Jiang) _#51, #53_
+* Routes (Helene Ma Yang) _#126_
 
 **Issues Organization and Filing**
 * Maintenance of issues (Helene Ma Yang & Lyon Zhao) _#10 ~ #12, #15, #18, #19, #31 ~ #38, #6 ~ #92_
