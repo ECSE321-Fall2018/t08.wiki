@@ -3,7 +3,7 @@
 ## `POST` createUser
 * User story:
   * As an user, I would like to be able to create an account in order to use the application. 
-* http mapping: `/api/user/createUser`
+* HTTP mapping: `/api/user/createUser`
 * Returns
   * success: "{role} {userName} created."
   * fail: "{role} {userName} could not be created, select a new username and make sure your email has not been used before."
@@ -48,7 +48,7 @@
 ## `POST` authorize
 * User story:
   * As a user, I would like to have my own private account so my information/history of trips remain confidential.
-* http mapping: `/api/user/authorize`
+* HTTP mapping: `/api/user/authorize`
 * Returns
   * user id: user is authorized
   * -1: user is not authorized
@@ -62,7 +62,7 @@
 ## `GET` getUser
 * User story:
   * As an administrator, I would like to find a user with their ID so I can manage things if needed. 
-* http mapping: `/api/user/users/{id}`
+* HTTP mapping: `/api/user/users/{id}`
 * Returns
   * ID's corresponding user 
 
@@ -73,7 +73,7 @@
 ## `POST` findUser
 * User story:
   * As a administrator, I would like to find a user by certain attributes so that I can manage things if needed. 
-* http mapping: `/api/user/find`
+* HTTP mapping: `/api/user/find`
 * Returns
   * a list of users
 
@@ -88,7 +88,7 @@
 ## `POST` getUnfilteredUserList
 * User story:
   * As an administrator, I would like to get the list of every user so I can manage things if needed. 
-* http mapping: `/api/user/userlist`
+* HTTP mapping: `/api/user/userlist`
 * Returns
   * unfiltered list of users
 
@@ -100,7 +100,7 @@
 ## `POST` getFilteredUserList
 * User story:
   * As an administrator, I would like to get the filtered list of top users so I can manage things if needed.
-* http mapping: `/api/trip/fuserlist
+* HTTP mapping: `/api/trip/fuserlist
 * Returns
   * filtered list of users
 
