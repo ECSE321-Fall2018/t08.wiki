@@ -19,7 +19,7 @@
 
 ## `GET` getVehicle
 * User story:
-  * As an administrator (?), I would like to be able to find a vehicle from its ID so I can manage things if needed. 
+  * As an administrator, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
 * http mapping: `/api/vehicles/{id}`
 * Returns
   * ID's corresponding vehicle
