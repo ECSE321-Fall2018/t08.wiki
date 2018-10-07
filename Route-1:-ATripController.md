@@ -1,6 +1,8 @@
 # **ATripController**
 
 ## `POST` createTrip
+* User story:
+  * As a driver, I would like to create a trip so that passengers can see my trip.
 * http mapping: `/api/trip/createtrip`
 * Returns
   * success: "Trip created starting at {startLocation} !"
@@ -19,6 +21,8 @@
 |driverpass   |String |driver's password|
 
 ## `POST` getUnfilteredTripsList
+* User story:
+  * As an administrator, I would like to get a list of every trip so that I can manage them. 
 * http mapping: `/api/trip/utripslist`
 * Returns
   * list of users OR
@@ -30,6 +34,8 @@
 |password   |String |administrator's password|
 
 ## `GET` getTrip
+* User story:
+  * As a ________, I would like to get a trip based on its ID to ________.
 * http mapping: `/api/trip/trips/{id}`
 * Returns
   * ID's corresponding trip
@@ -39,6 +45,8 @@
 |id   |int |ID's corresponding trip|
 
 ## `POST` selectTrip
+* User story:
+  * As a passenger, I would like to choose a trip to be able to be on said trip. 
 * http mapping: `/api/trip/selectTrip`
 * Returns
   * "Passenger {username} selected this trip."
@@ -50,6 +58,8 @@
 |password   |String |passenger's password|
 
 ## `POST` cancelTrip
+* User story:
+  * As a passenger, I would like to cancel a trip I've selected so I can have more freedom in my choices. 
 * http mapping: `/api/trip/cancelTrip`
 * Returns
   * "User or trip does not exist." OR
@@ -63,6 +73,8 @@
 |password   |String |passenger's password|
 
 ## `POST` changeTripStatus
+* User story:
+  * As a driver, I would to change my trip's status so _______.
 * http mapping: `/api/trip/status`
 * Returns
   * "User or trip does not exist." OR
@@ -76,9 +88,11 @@
 |tripid    |int |trip's ID|
 |username   |String |driver's username|
 |password   |String |driver's password|
-|tripstatus   |int ||
+|tripstatus   |int |???|
 
 ## `POST` passengerOnTrip
+* User story:
+  * As an administrator (?), I would like to see on which trip a particular passenger is on so I can manage things if needed. 
 * http mapping: `/api/trip/passengerontrip
 * Returns
   * passenger's ID
@@ -88,6 +102,8 @@
 |tripid    |int |trip's ID|
 
 ## `POST` driverOnTrip
+* User story:
+  * As an administrator (?), I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
 * http mapping: `/api/trip/driverontrip
 * Returns
   * driver's ID
@@ -96,7 +112,9 @@
 | ----------- |:-----:|:-------------:|
 |tripid    |int |trip's ID|
 
-## `POST` usertrip
+## `POST` usertrip* 
+User story:
+  * As a driver, I would like to ______________ so that I can ______________.
 * http mapping: `/api/trip/usertrip
 * Returns
   * ??
