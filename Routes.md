@@ -7,45 +7,100 @@
   * fail: "Unable to create trip."
 
 |Parameters   |Type   | Description   |          
-| ----------- |:-----:|:--------------|
+| ----------- |:-----:|:-------------:|
 |status       |int    | |
 |cost         |String |cost of trip|
-|cost         |String |cost of trip|
-|cost         |String |cost of trip|
-|cost         |String |cost of trip|
-|cost         |String |cost of trip|
-|cost         |String |cost of trip|
-|startLocation|     ||
+|startDate    |int    |trip beginning date|
+|endDate      |int    |trip ending date|
+|startLocation|String |trip start location|
+|stops        |String |stops in the trip|
+|vehicleid    |int    |vehicle's ID number|
+|driveruser   |String |driver's username|
+|driverpass   |String |driver's password|
 
-* getUnfilteredTripsList: `/api/trip/utripslist`
+## `POST` getUnfilteredTripsList
+* http mapping: `/api/trip/utripslist`
+* Returns
+  * list of users OR
+  * list of trips
 
-* 
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String |administrator's username|
+|password   |String |administrator's password|
 
-* 
+## `GET` getTrip
+* http mapping: `/api/trip/trips/{id}`
+* Returns
+  * ID's corresponding trip
 
-* 
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|id   |int |ID's corresponding trip|
 
-* 
+## `POST` selectTrip
+* http mapping: `/api/trip/selectTrip`
+* Returns
+  * "Passenger {username} selected this trip."
 
-* 
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|ATripID    |int |trip's ID|
+|username   |String |passenger's username|
+|password   |String |passenger's password|
 
-|Controller methods     |http mapping             |Parameters|
-| --------------------- |:-----------------------:| --------:|
-|             |     | $1600 |
-| |     |   $12 |
-| getTrip               |/api/trip/trips/{id}     |    $1 |
-| selectTrip            |/api/trip/selecttrip     | $1600 |
-| cancelATrip           |/api/trip/cancelTrip     |   $12 |
-| changeTripStatus      |/api/trip/status         |    $1 |
-| passengerOnTrip       |/api/trip/passengerontrip| $1600 |
-| driverOnTrip          |/api/trip/tripid         |   $12 |
-| usertrip              |/api/trip/usertrip       |    $1 |
+## `POST` cancelTrip
+* http mapping: `/api/trip/cancelTrip`
+* Returns
+  * "User or trip does not exist." OR
+  * "Unable to authenticate user to cancel trip." OR
+  * "Trip " {aTripID} "deleted"
 
-There must be at least 3 dashes separating each header cell.
-The outer pipes (|) are optional, and you don't need to make the 
-raw Markdown line up prettily. You can also use inline Markdown.
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|ATripID    |int |trip's ID|
+|username   |String |passenger's username|
+|password   |String |passenger's password|
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+## `POST` changeTripStatus
+* http mapping: `/api/trip/status`
+* Returns
+  * "User or trip does not exist." OR
+  * "Unable to authenticate user to change trip status." OR
+  * "Only a driver can change the status of a trip." OR
+  * "Driver can only change status of their own trip." OR
+  * "Trip status changed successfully."
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|tripid    |int |trip's ID|
+|username   |String |driver's username|
+|password   |String |driver's password|
+|tripstatus   |int ||
+
+## `POST` passengerOnTrip
+* http mapping: `/api/trip/passengerontrip
+* Returns
+  * passenger's ID
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|tripid    |int |trip's ID|
+
+## `POST` driverOnTrip
+* http mapping: `/api/trip/driverontrip
+* Returns
+  * driver's ID
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|tripid    |int |trip's ID|
+
+## `POST` usertrip
+* http mapping: `/api/trip/usertrip
+* Returns
+  * driver's ID
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|tripid    |int |trip's ID|
