@@ -93,7 +93,7 @@
 ## `POST` passengerOnTrip
 * User story:
   * As an administrator, I would like to see on which trip a particular passenger is on so I can manage things if needed. 
-* HTTP mapping: `/api/trip/passengers
+* HTTP mapping: `/api/trip/passengers`
 * Returns
   * passenger's ID
 
