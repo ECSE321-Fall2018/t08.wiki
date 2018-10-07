@@ -88,7 +88,7 @@
 |tripid    |int |trip's ID|
 |username   |String |driver's username|
 |password   |String |driver's password|
-|tripstatus   |int |???|
+|tripstatus   |int |tripstatus|
 
 ## `POST` passengerOnTrip
 * User story:
