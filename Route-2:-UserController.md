@@ -58,13 +58,15 @@
 
 ## `POST` findUser
 * User story:
-  * As a ___________, I would like to __________ so that I can __________. 
+  * As a administrator, I would like to find a user by certain attributes so that I can manage things if needed. 
 * http mapping: `/api/user/find`
 * Returns
   * a list of users
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
+|adminusername|String|Admin username|
+|adminpassword|String|Admin password|
 |username   |String |user's username|
 |password   |String |user's password|
 |email    |String |user's email address|
@@ -83,7 +85,7 @@
 
 ## `POST` getFilteredUserList
 * User story:
-  * As a ___________, I would like to _____________ so that I can _________________. 
+  * As an administrator, I would like to get the filtered list of top users so I can manage things if needed.
 * http mapping: `/api/trip/fuserlist
 * Returns
   * filtered list of users
