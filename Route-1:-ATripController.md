@@ -113,7 +113,7 @@
 | ----------- |:-----:|:-------------:|
 |tripid    |int |trip's ID|
 
-## `POST` usertrip* 
+## `POST` usertrip
 User story:
   * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
 * http mapping: `/api/trip/usertrip
