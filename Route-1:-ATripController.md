@@ -35,7 +35,7 @@
 
 ## `GET` getTrip
 * User story:
-  * As a ________, I would like to get a trip based on its ID to ________.
+  * As a user, I would like to get a trip based on its ID to be able to obtain information.
 * http mapping: `/api/trip/trips/{id}`
 * Returns
   * ID's corresponding trip
