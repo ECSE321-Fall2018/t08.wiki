@@ -10,7 +10,6 @@
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
-|status       |int    |active or inactive user |
 |cost         |String |cost of trip|
 |startDate    |int    |trip beginning date|
 |endDate      |int    |trip ending date|
