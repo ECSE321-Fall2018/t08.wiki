@@ -30,11 +30,12 @@
 
 ## `POST` findVehicleForDriver
 * User story:
-  * As an administrator, I would like to see the vehicles under a certain driver to be able to manage things if needs be.
+  * As an Driver, I would like to see my vehicles to be able to manage things if needs be.
 * http mapping: `/api/vehicle/finddriver`
 * Returns
   * list of vehicles
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
-|driveid   |int |driver's ID|
+|driverusername   |String |driver username|
+|driverpassword   |String |driver password|
