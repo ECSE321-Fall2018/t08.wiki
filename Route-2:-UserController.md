@@ -64,7 +64,7 @@
   * As an administrator, I would like to find a user with their ID so I can manage things if needed. 
 * HTTP mapping: `/api/user/users/{id}`
 * Returns
-  * ID's corresponding user 
+  * User object
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
