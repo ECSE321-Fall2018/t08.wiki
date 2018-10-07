@@ -8,7 +8,7 @@
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
-|status       |int    | |
+|status       |int    |active or inactive user |
 |cost         |String |cost of trip|
 |startDate    |int    |trip beginning date|
 |endDate      |int    |trip ending date|
@@ -99,8 +99,9 @@
 ## `POST` usertrip
 * http mapping: `/api/trip/usertrip
 * Returns
-  * driver's ID
+  * ??
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
-|tripid    |int |trip's ID|
+|username   |String |driver's username|
+|password   |String |driver's password|
