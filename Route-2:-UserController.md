@@ -11,7 +11,6 @@
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
 |username   |String |user's username|
-|status       |boolean    |??? |
 |email|String |user's email adress|
 |name      |String    |user's name|
 |role        |String |passenger, driver, or administrator|
