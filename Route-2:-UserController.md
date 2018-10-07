@@ -37,13 +37,27 @@
   * As a user, I would like to have my own private account so my information/history of trips remain confidential.
 * http mapping: `/api/user/authenticate`
 * Returns
-  * success: user can log in
-  * fail: user cannot log in
+  * user id: user can log in
+  * -1: user cannot log in
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
 |username   |String |user's username|
 |password   |String |user's password|
+
+## `POST` authorize
+* User story:
+  * As a user, I would like to have my own private account so my information/history of trips remain confidential.
+* http mapping: `/api/user/authorize`
+* Returns
+  * user id: user is authorized
+  * -1: user is not authorized
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String |user's username|
+|password   |String |user's password|
+|role |String |user's role|
 
 ## `GET` getUser
 * User story:
