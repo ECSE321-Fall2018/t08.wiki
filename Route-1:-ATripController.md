@@ -59,7 +59,7 @@
 
 ## `POST` cancelTrip
 * User story:
-  * As a passenger, I would like to cancel a trip I've selected so I can have more freedom in my choices. 
+  * As a passenger or driver, I would like to cancel a trip I've selected so I can have more freedom in my choices. 
 * http mapping: `/api/trip/cancelTrip`
 * Returns
   * "User or trip does not exist." OR
@@ -69,8 +69,8 @@
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
 |ATripID    |int |trip's ID|
-|username   |String |passenger's username|
-|password   |String |passenger's password|
+|username   |String |username|
+|password   |String |password|
 
 ## `POST` changeTripStatus
 * User story:
