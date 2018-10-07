@@ -3,7 +3,7 @@
 ## `POST` createTrip
 * User story:
   * As a driver, I would like to create a trip so that passengers can see my trip.
-* HTTP mapping: `/api/trip/createtrip`
+* HTTP mapping: `/api/trip/create`
 * Returns
   * success: "Trip created starting at {startLocation} !"
   * fail: "Unable to create trip."
@@ -46,7 +46,7 @@
 ## `POST` selectTrip
 * User story:
   * As a passenger, I would like to choose a trip to be able to be on said trip. 
-* HTTP mapping: `/api/trip/selectTrip`
+* HTTP mapping: `/api/trip/select`
 * Returns
   * "Passenger {username} selected this trip."
 
@@ -59,7 +59,7 @@
 ## `POST` cancelTrip
 * User story:
   * As a passenger or driver, I would like to cancel a trip I've selected so I can have more freedom in my choices. 
-* HTTP mapping: `/api/trip/cancelTrip`
+* HTTP mapping: `/api/trip/cancel`
 * Returns
   * "User or trip does not exist." OR
   * "Unable to authenticate user to cancel trip." OR
@@ -93,7 +93,7 @@
 ## `POST` passengerOnTrip
 * User story:
   * As an administrator, I would like to see on which trip a particular passenger is on so I can manage things if needed. 
-* HTTP mapping: `/api/trip/passengerontrip
+* HTTP mapping: `/api/trip/passengers
 * Returns
   * passenger's ID
 
@@ -104,7 +104,7 @@
 ## `POST` driverOnTrip
 * User story:
   * As a user, I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
-* HTTP mapping: `/api/trip/driverontrip
+* HTTP mapping: `/api/trip/driver
 * Returns
   * driver's ID
 
@@ -115,7 +115,7 @@
 ## `POST` usertrip
 User story:
   * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
-* HTTP mapping: `/api/trip/usertrip
+* HTTP mapping: `/api/trip/usertrips
 * Returns
   * List of Trip Ids
 
