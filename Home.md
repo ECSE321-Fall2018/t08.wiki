@@ -13,14 +13,13 @@
 **Wiki** 
 * Description and tag (Tianhan Jiang) _#51, #53_
 * Routes (Helene Ma Yang) _#126_
+* User stories (Helene Ma Yang) _#96_
 
 **Issues Organization and Filing**
 * Maintenance of issues (Helene Ma Yang & Lyon Zhao) _#10 ~ #12, #15, #18, #19, #31 ~ #38, #6 ~ #92_
 
 **Project** (Tianhan Jiang) _#102_
 * Tabs for facilitated view
-
-** User Stories** (Helene M) _#96_
 
 ### Set up and Initialization (Cyril Yared)
 * Springboot dependencies _#6_
