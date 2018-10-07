@@ -93,7 +93,7 @@
 
 ## `POST` passengerOnTrip
 * User story:
-  * As an administrator (?), I would like to see on which trip a particular passenger is on so I can manage things if needed. 
+  * As an administrator, I would like to see on which trip a particular passenger is on so I can manage things if needed. 
 * http mapping: `/api/trip/passengerontrip
 * Returns
   * passenger's ID
@@ -104,7 +104,7 @@
 
 ## `POST` driverOnTrip
 * User story:
-  * As an administrator (?), I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
+  * As a user, I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
 * http mapping: `/api/trip/driverontrip
 * Returns
   * driver's ID
@@ -115,12 +115,12 @@
 
 ## `POST` usertrip* 
 User story:
-  * As a driver, I would like to ______________ so that I can ______________.
+  * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
 * http mapping: `/api/trip/usertrip
 * Returns
-  * ??
+  * List of Trip Ids
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
-|username   |String |driver's username|
-|password   |String |driver's password|
+|username   |String | username|
+|password   |String |password|
