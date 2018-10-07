@@ -100,7 +100,7 @@
 ## `POST` getFilteredUserList
 * User story:
   * As an administrator, I would like to get the filtered list of top users so I can manage things if needed.
-* HTTP mapping: `/api/trip/fuserlist
+* HTTP mapping: `/api/trip/fuserlist`
 * Returns
   * filtered list of users
 
