@@ -19,7 +19,7 @@
 
 ## `GET` getVehicle
 * User story:
-  * As an administrator, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
+  * As a user, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
 * http mapping: `/api/vehicles/{id}`
 * Returns
   * ID's corresponding vehicle
@@ -30,7 +30,7 @@
 
 ## `POST` findVehicleForDriver
 * User story:
-  * As an Driver, I would like to see my vehicles to be able to manage things if needs be.
+  * As a driver, I would like to see my vehicles to be able to manage things if needs be.
 * http mapping: `/api/vehicle/finddriver`
 * Returns
   * list of vehicles
