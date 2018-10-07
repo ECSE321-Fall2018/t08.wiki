@@ -104,7 +104,7 @@
 ## `POST` driverOnTrip
 * User story:
   * As a user, I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
-* HTTP mapping: `/api/trip/driver
+* HTTP mapping: `/api/trip/driver`
 * Returns
   * driver's ID
 
@@ -115,7 +115,7 @@
 ## `POST` usertrip
 User story:
   * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
-* HTTP mapping: `/api/trip/usertrips
+* HTTP mapping: `/api/trip/usertrips`
 * Returns
   * List of Trip Ids
 
