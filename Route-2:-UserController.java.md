@@ -1,6 +1,8 @@
 # **UserController**
 
 ## `POST` createUser
+* User story:
+  * As an user, I would like to be able to create an account in order to use the application. 
 * http mapping: `/api/user/createUser`
 * Returns
   * success: "{role} {userName} created."
@@ -16,6 +18,8 @@
 |password   |String |user's password|
 
 ## `POST` updateUser
+* User story:
+  * As an user, I would like to update my profile so that I can change my credentials/role.
 * http mapping: `/api/user/updateUser`
 * Returns
   * updated user
@@ -29,6 +33,8 @@
 |password   |String |user's password|
 
 ## `POST` authenticateUser
+* User story:
+  * As a user, I would like to have my own private account so my information/history of trips remain confidential.
 * http mapping: `/api/user/authenticate`
 * Returns
   * success: user can log in
@@ -40,6 +46,8 @@
 |password   |String |user's password|
 
 ## `GET` getUser
+* User story:
+  * As an administrator, I would like to find a user with their ID so I can manage things if needed. 
 * http mapping: `/api/user/users/{id}`
 * Returns
   * ID's corresponding user 
@@ -49,6 +57,8 @@
 |id   |int |ID's corresponding user|
 
 ## `POST` findUser
+* User story:
+  * As a ___________, I would like to __________ so that I can __________. 
 * http mapping: `/api/user/find`
 * Returns
   * a list of users
@@ -60,6 +70,8 @@
 |email    |String |user's email address|
 
 ## `POST` getUnfilteredUserList
+* User story:
+  * As an administrator, I would like to get the list of every user so I can manage things if needed. 
 * http mapping: `/api/user/userlist`
 * Returns
   * unfiltered list of users
@@ -70,9 +82,11 @@
 |password   |String |user's password|
 
 ## `POST` getFilteredUserList
+* User story:
+  * As a ___________, I would like to _____________ so that I can _________________. 
 * http mapping: `/api/trip/fuserlist
 * Returns
-  * unfiltered list of users
+  * filtered list of users
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
