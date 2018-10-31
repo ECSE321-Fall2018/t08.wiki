@@ -19,7 +19,7 @@
 |driverpass   |String |driver's password|
 
 # **VehicleController**
-## `POST` createVehicle(modified)
+## `POST` createVehicle (modified)
 * User story:
   * As a driver, I would like to give passengers details about my vehicle to ensure they can recognize the correct vehicle.
 * HTTP mapping: `/api/vehicle/create`
