@@ -24,7 +24,7 @@
   * end time (selection)
   
 ## Create Vehicle 
-(if drive did not create vehicle before creating trip)
+(if driver did not create their vehicle before creating the trip)
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150753_512658585899431_1678362172897361920_n.png?_nc_cat=104&_nc_ht=scontent-lga3-1.xx&oh=c1938b6bebd76d7ce09797f9c81531a0&oe=5C3C55E1)
 
