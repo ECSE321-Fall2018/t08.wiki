@@ -1,0 +1,44 @@
+# Home Screen
+
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
+
+* allow driver to:
+  * view the driver's trip
+  * create new trip
+  * update his user information
+  * sign out
+
+# Create Trip
+## Main Screen
+* Note that stop 1 is the final destination by default
+
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150386_1145066055618411_357005159181582336_n.png?_nc_cat=108&_nc_ht=scontent-lga3-1.xx&oh=2dbe6fc5d1a33cf532e4ec92d982d2ab&oe=5C7B6F9F)
+
+* In order to create a trip, driver must fill out:
+  * starting location (string)
+  * start date (selection)
+  * start time (selection)
+  * at least one stop (the other two are optional) (string)
+    * a cost associated with each stop (integer)
+  * end date (selection)
+  * end time (selection)
+  
+## Create Vehicle 
+(if drive did not create vehicle before creating trip)
+
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150753_512658585899431_1678362172897361920_n.png?_nc_cat=104&_nc_ht=scontent-lga3-1.xx&oh=c1938b6bebd76d7ce09797f9c81531a0&oe=5C3C55E1)
+
+* to create vehicle, driver must fill out:
+  * vehicle type (string)
+  * model (string)
+  * color (string)
+  * number of seat (integer)
+
+# My trip
+allow driver to view their trips
+
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45167886_330422214180229_3830852618893131776_n.png?_nc_cat=107&_nc_ht=scontent-lga3-1.xx&oh=ddce45597d9207b085f2b8707112f5f0&oe=5C7CCA42)
+
+* contains information about:
+  * starting location
+  * stops (stop 1 is considered as final destination)
