@@ -37,3 +37,18 @@
 |colour       |String |vehicle's colour|
 |model        |String |vehicle's model|
 |vehicleType  |String |type of vehicle|
+
+# **UserController**
+## `POST` login (added)
+* User story:
+  * As a user, I would like to be able to log into my account
+* HTTP mapping: `/api/user/login`
+* Returns
+  * success: role of the user
+  * fail: 
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username     |String |   username    |
+|password     |String |   password    |
+
