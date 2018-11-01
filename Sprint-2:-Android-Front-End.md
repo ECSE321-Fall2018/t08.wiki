@@ -9,7 +9,9 @@
 **Wiki**
 
 *Update wiki (Tianhan Jiang) #148
+
 *Issues Organization and Filing* (Helene My)
+
 *wiki app description | Routes (Yun Hao
 
 **Design**
