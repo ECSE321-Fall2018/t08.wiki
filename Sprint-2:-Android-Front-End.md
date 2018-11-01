@@ -10,11 +10,11 @@
 
 * Update wiki (Tianhan Jiang) #148
 * Issues Organization and Filing* (Helene My)
-* wiki app description | Routes (Yun Hao)
+* wiki app description | Routes (Yun Hao, Jeffery Tang)
 
 **Design**
 
-* Logos design (Helene My) #217
+* Logos design (Helene My, Jeffery Tang) #217
 * GUI interface (driver and passenger) (Cyril Yared, Helene My) #240
 
 **Set up and Initialization**
@@ -47,6 +47,7 @@
 * MyTrips for drivers (Cyril Yared) #221
 * Update users in passenger (Cyril Yared) #219
 * Find Trip (Cyril yared) #237
+* Email validation for registration (Jeffery Tang) #245
 
 **Unit Tests**
 
