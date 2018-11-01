@@ -2,7 +2,7 @@
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
 
-* allow driver to:
+* allows driver to:
   * view the driver's trip
   * create new trip
   * update his user information
@@ -35,7 +35,7 @@
   * number of seat (integer)
 
 # My trip
-allow driver to view their trips
+allows driver to view their trips
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45167886_330422214180229_3830852618893131776_n.png?_nc_cat=107&_nc_ht=scontent-lga3-1.xx&oh=ddce45597d9207b085f2b8707112f5f0&oe=5C7CCA42)
 
