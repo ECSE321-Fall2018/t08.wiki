@@ -5,7 +5,7 @@
 **Documentation**
 *Readme file with instruction on used technologies* (Jeffery Tang)
 
-*Wiki*
+**Wiki**
 *Update wiki (Tianhan Jiang) #148
 *Issues Organization and Filing* (Helene My)
 *wiki app description | Routes (Yun Hao
