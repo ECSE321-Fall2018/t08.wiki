@@ -34,8 +34,8 @@
   * color (string)
   * number of seat (integer)
 
-# My trip
-allows driver to view their trips
+# My Trip
+* allows driver to view their trips
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45167886_330422214180229_3830852618893131776_n.png?_nc_cat=107&_nc_ht=scontent-lga3-1.xx&oh=ddce45597d9207b085f2b8707112f5f0&oe=5C7CCA42)
 
