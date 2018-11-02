@@ -19,24 +19,14 @@ Pretty self explanatory:
 
 If you click on "My Trips", you'll notice that it leads to a blank page. This is because as a passenger, you have not selected any trips yet.
 
-# Create Vehicle 
-Before you can create a trip, you must specify the details of your vehicle. To do so, click "Update User" from the main screen menu:
-
-![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150753_512658585899431_1678362172897361920_n.png?_nc_cat=104&_nc_ht=scontent-lga3-1.xx&oh=c1938b6bebd76d7ce09797f9c81531a0&oe=5C3C55E1)
-
 # Main Screen
-After that, you are now able to create a trip. In the main screen menu, click "Create Trip":
+To select a trip, go to the main screen menu and click "Select Trip".
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150386_1145066055618411_357005159181582336_n.png?_nc_cat=108&_nc_ht=scontent-lga3-1.xx&oh=2dbe6fc5d1a33cf532e4ec92d982d2ab&oe=5C7B6F9F)
 
-As you can see from above, the list of details a driver must fill out for a stop is quite extensive:
-* starting location (string)
-* start date (selection)
-* start time (selection)
-* at least one stop (string)
-* a cost associated with each stop (integer)
-* end date (selection)
-* end time (selection)
+You'll have access to a variety of optional filters. To avoid them, you can simply press enter without touching any of the text fields. Pressing enter will give you access to the trips you want:
+
+Click select.
 
 # My Trip
 Now that you have created at least one trip, you can view them now. Go to the main screen menu and click "My Trips":
@@ -44,3 +34,8 @@ Now that you have created at least one trip, you can view them now. Go to the ma
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45167886_330422214180229_3830852618893131776_n.png?_nc_cat=107&_nc_ht=scontent-lga3-1.xx&oh=ddce45597d9207b085f2b8707112f5f0&oe=5C7CCA42)
 
 The left column is the trip ID, while the right column contains the starting location and stops.
+
+# Create Vehicle 
+Before you can create a trip, you must specify the details of your vehicle. To do so, click "Update User" from the main screen menu:
+
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150753_512658585899431_1678362172897361920_n.png?_nc_cat=104&_nc_ht=scontent-lga3-1.xx&oh=c1938b6bebd76d7ce09797f9c81531a0&oe=5C3C55E1)
