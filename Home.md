@@ -1,3 +1,3 @@
 # **Welcome to the t08 wiki!**
-* In this section, a brief summary of tasks are presented and associated with their main contributors.
+* Pages marked with a general title to the right are a brief summary of tasks presented and associated with their main contributors.
 * Related issue numbers are also shown for easy verification.
