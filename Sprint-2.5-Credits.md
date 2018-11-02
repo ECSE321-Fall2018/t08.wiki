@@ -9,7 +9,7 @@
 **Wiki**
 
 * Update wiki (Tianhan Jiang, Helene MY) #148
-* Issues Organization and Filing* (Helene MY)
+* Issues Organization and Filing (Helene MY)
 * Wiki app description | Routes (Yun Hao, Jeffery Tang)
 
 **Design**
@@ -32,10 +32,10 @@
 **Updating Existing Controllers and Creating new Controller Methods**
 
 * Login method creation (Cyril Yared) #135, #163, #164
-* update login for Driver (Zhao Liang) #167
+* Update login for Driver (Zhao Liang) #167
 * Modify backend controllers to send HTTP status (Cyril Yared) #169
 * Add check password feature (Cyril Yared) #191
-* add Modify Trip method (Cyril Yared) #193
+* Add Modify Trip method (Cyril Yared) #193
 
 **Activities**
 
