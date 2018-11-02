@@ -8,9 +8,9 @@
 
 **Wiki**
 
-* Update wiki (Tianhan Jiang) #148
+* Update wiki (Tianhan Jiang, Helene MY) #148
 * Issues Organization and Filing* (Helene MY)
-* wiki app description | Routes (Yun Hao, Jeffery Tang)
+* Wiki app description | Routes (Yun Hao, Jeffery Tang)
 
 **Design**
 
@@ -39,11 +39,11 @@
 
 **Activities**
 
-* Login, register, main activity page passenger & driver(Cyril Yared) #175 - #180, #189, #190
-* create Trip interface (Zhao Liang) #201, #204, #209
+* Login, register, main activity page passenger & driver (Cyril Yared) #175 - #180, #189, #190
+* Create Trip interface (Zhao Liang) #201, #204, #209
 * RegisterNewVehicle for Driver (Tianhan Jiang) #205, #215
-* menus to view current trips (Cyril Yared) #210
-* option to cancel trip (Cyril Yared) #211, 222
+* Menus to view current trips (Cyril Yared) #210
+* Option to cancel trip (Cyril Yared) #211, 222
 * MyTrips for drivers (Cyril Yared) #221
 * Update users in passenger (Cyril Yared) #219
 * Find Trip (Cyril Yared) #237
@@ -52,4 +52,4 @@
 **Unit Tests**
 
 * Unit tests for login, Registration for both driver and passenger (Cyril Yared) #195 - #198 and pretty much unit tests for everything else
-* create vehicle (Tianhan Jiang) #214
+* Create vehicle (Tianhan Jiang) #214
