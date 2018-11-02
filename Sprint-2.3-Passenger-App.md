@@ -3,11 +3,11 @@
 # Login/Register Page
 When you run the app, you will be greeted by a login page:
 
-[img]
+<img src="https://user-images.githubusercontent.com/20577302/47897808-87f8ab80-de49-11e8-9aff-4ae9e6ae993c.png" height="500" />
 
 If this is your first time here, you will probably want to register for an account. To do that, click the "Register" button to get to the register page:
 
-[img]
+<img src="https://user-images.githubusercontent.com/20577302/47897903-fdfd1280-de49-11e8-932e-573c00bdcab0.png" height="500" />
 
 After you have registered, you may login to the app.
 Note: You cannot use your passenger's account to login into the driver app.
@@ -15,14 +15,14 @@ Note: You cannot use your passenger's account to login into the driver app.
 # Home Screen
 Pretty self explanatory:
 
-![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
+<img src="https://user-images.githubusercontent.com/20577302/47897926-10774c00-de4a-11e8-8b3d-58ef33de55e1.png" height="500" />
 
 If you click on "My Trips", you'll notice that it leads to a blank page. This is because as a passenger, you have not selected any trips yet.
 
 # Main Screen
 To select a trip, go to the main screen menu and click "Select Trip".
 
-![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150386_1145066055618411_357005159181582336_n.png?_nc_cat=108&_nc_ht=scontent-lga3-1.xx&oh=2dbe6fc5d1a33cf532e4ec92d982d2ab&oe=5C7B6F9F)
+<img src="https://user-images.githubusercontent.com/20577302/47897960-271da300-de4a-11e8-966f-8ee95cf9c3b6.png" height="500" />
 
 You'll have access to a variety of optional filters. To avoid them, you can simply press enter without touching any of the text fields. Pressing enter will give you access to the trips you want:
 
