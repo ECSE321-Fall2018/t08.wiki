@@ -54,7 +54,7 @@ You can even click on a trip to...
 * modify its details
 * cancel it
 
-<img src="https://user-images.githubusercontent.com/20577302/47898855-03f4f280-de4e-11e8-8228-ee4a9c25f749.png" height="500"  />
+<img src="https://user-images.githubusercontent.com/20577302/47899479-0b1d0000-de50-11e8-88bd-187197592497.png" height="500"  />
 
 # Update User
 If you need to update your email, name, or password, go to the main menu screen and press "Update User" to get to this page:
