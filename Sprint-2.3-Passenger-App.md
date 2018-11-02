@@ -1,4 +1,6 @@
-**Note:** If you see error `"Failure: Attempt to invoke method 'int org.json.JSONObject.getInt(java.lang.String)' on a null object reference"`, the Android app is unable to communicate with the backend database. It may be possible that our Heroku server is down, which shuts off after a certain period of inactivity. If this happens, run this command in the terminal `curl -X GET https://rideshare08.herokuapp.com/api/trip/trips/8` to "wake" the server up.
+**Note:** If you see error `"Failure: Attempt to invoke method 'int org.json.JSONObject.getInt(java.lang.String)' on a null object reference"`, the Android app is unable to communicate with the backend database.
+
+It may be possible that our Heroku server is down, which shuts off after a certain period of inactivity. If this happens, run this command in the terminal `curl -X GET https://rideshare08.herokuapp.com/api/trip/trips/8` to "wake" the server up.
 
 # Login/Register Page
 When you run the app, you will be greeted by a login page:
