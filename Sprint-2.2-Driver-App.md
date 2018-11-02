@@ -46,6 +46,13 @@ Now that you have created at least one trip, you can view them now. Go to the ma
 <img src="https://user-images.githubusercontent.com/20577302/47898056-998e8300-de4a-11e8-89a6-1a837e30bb0f.png" height="500" />
 
 The left column is the trip ID, while the right column contains the starting location and stops.
+You can even click on a trip to...
+* see more details
+* change its status
+* modify its details
+* cancel it
+
+<img src="https://user-images.githubusercontent.com/20577302/47898855-03f4f280-de4e-11e8-8228-ee4a9c25f749.png" />
 
 # Update User
 If you need to update your email, name, or password, go to the main menu screen and press "Update User" to get to this page:
