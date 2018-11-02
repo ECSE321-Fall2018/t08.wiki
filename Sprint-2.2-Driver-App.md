@@ -46,3 +46,4 @@ Now that you have created at least one trip, you can view them now. Go to the ma
 The left column is the trip ID, while the right column contains the starting location and stops.
 
 # Update User
+If you need to update your email, name, or password, go to the main menu screen and press "Update User":
