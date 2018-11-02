@@ -1,3 +1,6 @@
 # Welcome to the t08 wiki!
-* Pages marked with a general title to the right are a brief summary of tasks presented and associated with their main contributors.
-* Related issue numbers are also shown for easy verification.
+The wiki pages on the right contain more information about our project.
+
+The sprint 1 pages contain our backend API documentation.
+
+The sprint 2 pages contain more backend API documentation, as well as instructions on how to use our driver and passenger Android apps.
