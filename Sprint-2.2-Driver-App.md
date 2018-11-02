@@ -3,17 +3,17 @@
 # Login Page
 When you run the app, you will be greeted by a login page:
 
-[img]
+
 
 If this is your first time here, you will probably want to register for an account. To do that, click the "Register" button:
 
 [img]
 
-After you have registered, you may login to the app.
+After you have registered, you may login to the app by pressing the "Login" button.
 Note: You cannot use your driver's account to login into the passenger app.
 
 # Main Screen Menu
-Pretty self explanatory:
+After logging in, you'll see the main screen menu, which is pretty self-explanatory:
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
 
