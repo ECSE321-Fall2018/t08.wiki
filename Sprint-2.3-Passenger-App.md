@@ -22,20 +22,18 @@ Pretty self explanatory:
 If you click on "My Trips", you'll notice that it leads to a blank page. This is because as a passenger, you have not selected any trips yet.
 
 # Select Trip
-To select a trip, go to the main screen menu and click "Select Trip".
+To select a trip, go to the main screen menu and click "Find Trip" to get to this page:
 
 <img src="https://user-images.githubusercontent.com/20577302/47898102-d195c600-de4a-11e8-8eca-42dbd53bd5c6.png" height="500" />
 
-You'll have access to a variety of optional filters. To avoid them, you can simply press enter without touching any of the text fields. Pressing enter will give you access to the trips you want:
-
-Click select.
+You'll have access to a variety of optional filters. To avoid them, you can simply press "Select Trip" without touching any of the text fields. This will retrieve a list of trips, which you can click to see more detail and add a trip:
 
 <img src="https://user-images.githubusercontent.com/20577302/47898104-d35f8980-de4a-11e8-8a4d-aea08f2a2012.png" height="500" />
 
 <img src="https://user-images.githubusercontent.com/20577302/47898107-d5294d00-de4a-11e8-9366-7b6175353658.png" height="500" />
 
 # My Trip
-Now that you have selected at least one trip, you can view your trips now. Go to the main screen menu and click "My Trips":
+Now that you have selected at least one trip, you can view your trips now. Go to the main screen menu and click "My Trips" to get to this page:
 
 <img src="https://user-images.githubusercontent.com/20577302/47898108-d78ba700-de4a-11e8-836c-fc6e2272dba6.png" height="500" />
 
@@ -48,6 +46,8 @@ You can even press the X button to unselect a trip.
 There is also a back button at the top left corner to go back.
 
 # Update User
-If you need to update your email, name, or password, go to the main menu screen and press "Update User":
+If you need to update your email, name, or password, go to the main menu screen and press "Update User" to get to this page:
 
 <img src="https://user-images.githubusercontent.com/20577302/47898115-db1f2e00-de4a-11e8-9e04-2ba740d16c8c.png" height="500" />
+
+In the example above, the user is changing username and password.
