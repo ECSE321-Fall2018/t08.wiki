@@ -12,7 +12,7 @@ If this is your first time here, you will probably want to register for an accou
 After you have registered, you may login to the app.
 Note: You cannot use your driver's account to login into the passenger app.
 
-# Home Screen
+# Main Screen Menu
 Pretty self explanatory:
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
@@ -24,7 +24,7 @@ Before you can create a trip, you must specify the details of your vehicle. To d
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150753_512658585899431_1678362172897361920_n.png?_nc_cat=104&_nc_ht=scontent-lga3-1.xx&oh=c1938b6bebd76d7ce09797f9c81531a0&oe=5C3C55E1)
 
-# Main Screen
+# Create Trip
 After that, you are now able to create a trip. In the main screen menu, click "Create Trip":
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45150386_1145066055618411_357005159181582336_n.png?_nc_cat=108&_nc_ht=scontent-lga3-1.xx&oh=2dbe6fc5d1a33cf532e4ec92d982d2ab&oe=5C7B6F9F)
@@ -38,9 +38,11 @@ As you can see from above, the list of details a driver must fill out for a stop
 * end date (selection)
 * end time (selection)
 
-# My Trip
+# My Trips
 Now that you have created at least one trip, you can view them now. Go to the main screen menu and click "My Trips":
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45167886_330422214180229_3830852618893131776_n.png?_nc_cat=107&_nc_ht=scontent-lga3-1.xx&oh=ddce45597d9207b085f2b8707112f5f0&oe=5C7CCA42)
 
 The left column is the trip ID, while the right column contains the starting location and stops.
+
+# Update User
