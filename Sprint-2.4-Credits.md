@@ -53,3 +53,7 @@
 
 * Unit tests for login, Registration for both driver and passenger (Cyril Yared) #195 - #198 and pretty much unit tests for everything else
 * Create vehicle (Tianhan Jiang) #214
+
+**Review**
+* Code review (Jeffery Tang, Helene MY) 
+* GUI updates (Helene MY)
