@@ -1,3 +1,5 @@
+Note: If you are having connection issues while using the app, it may be possible that our Heroku server is down, which shuts off after a certain period of inactivity. If this happens, run this command in the terminal `curl -X GET https://rideshare08.herokuapp.com/api/trip/trips/8` to "wake" the server up.
+
 # Home Screen
 
 ![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/45030009_364633814080272_103286722153938944_n.png?_nc_cat=110&_nc_ht=scontent-lga3-1.xx&oh=5e9919fe8d60f12b5841b1fb5c65feae&oe=5C7DDC58)
