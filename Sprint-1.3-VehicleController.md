@@ -20,7 +20,7 @@
 ## `GET` getVehicle
 * User story:
   * As a user, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
-* http mapping: `/api/vehicles/{id}`
+* http mapping: `/api/vehicle/vehicles/{id}`
 * Returns
   * Vehicle object
 
