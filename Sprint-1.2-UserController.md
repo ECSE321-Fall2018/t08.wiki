@@ -59,6 +59,19 @@
 |password   |String |user's password|
 |role |String |user's role|
 
+## `POST` login
+* User story:
+  * As a user, I would like to login and verify my role.
+* HTTP mapping: `/api/user/login`
+* Returns
+  * role: user is authorized and has role
+  * empty string (""): user is not authorized
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String |user's username|
+|password   |String |user's password|
+
 ## `GET` getUser
 * User story:
   * As an administrator, I would like to find a user with their ID so I can manage things if needed. 
