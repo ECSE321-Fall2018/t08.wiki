@@ -19,6 +19,25 @@
 |driveruser   |String |driver's username|
 |driverpass   |String |driver's password|
 
+## `POST` modifyTrip
+* User story:
+  * As a driver, I would like to modify a trip so that passengers can see updates.
+* HTTP mapping: `/api/trip/modify`
+* Returns
+  * success: Modified ATrip object
+  * failure: null
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|tripid       |int |trip id|
+|cost         |String |cost of trip|
+|startDate    |int    |trip beginning date|
+|endDate      |int    |trip ending date|
+|startLocation|String |trip start location|
+|stops        |String |stops in the trip|
+|driveruser   |String |driver's username|
+|driverpass   |String |driver's password|
+
 ## `POST` getUnfilteredTripsList
 * User story:
   * As an administrator, I would like to get a list of every trip so that I can manage them. 
