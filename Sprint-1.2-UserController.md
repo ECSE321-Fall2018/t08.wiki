@@ -68,7 +68,10 @@
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
+|adminusername|String|Admin username|
+|adminpassword|String|Admin password|
 |id   |int |ID's corresponding user|
+* Note: The URL for an HTTP GET will look like this `https://rideshare08.herokuapp.com/api/user/users/1?adminusername=admin&adminpass=password`. This will retrieve user 1 with the admin username "admin" and the admin password "password."
 
 ## `POST` findUser
 * User story:
@@ -84,6 +87,7 @@
 |username   |String |user's username|
 |password   |String |user's password|
 |email    |String |user's email address|
+
 
 ## `POST` getUnfilteredUserList
 * User story:
