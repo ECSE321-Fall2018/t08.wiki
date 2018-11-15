@@ -11,8 +11,8 @@
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
 |cost         |String |cost of trip|
-|startDate    |int    |trip beginning date|
-|endDate      |int    |trip ending date|
+|startDate    |Long    |trip beginning date (UNIX Time Stamp)|
+|endDate      |Long    |trip ending date (Unix Time Stamp)|
 |startLocation|String |trip start location|
 |stops        |String |stops in the trip|
 |vehicleid    |int    |vehicle's ID number|
@@ -31,8 +31,8 @@
 | ----------- |:-----:|:-------------:|
 |tripid       |int |trip id|
 |cost         |String |cost of trip|
-|startDate    |int    |trip beginning date|
-|endDate      |int    |trip ending date|
+|startDate    |Long    |trip beginning date (UNIX Time Stamp)|
+|endDate      |Long    |trip ending date (UNIX Time Stamp)|
 |startLocation|String |trip start location|
 |stops        |String |stops in the trip|
 |driveruser   |String |driver's username|
