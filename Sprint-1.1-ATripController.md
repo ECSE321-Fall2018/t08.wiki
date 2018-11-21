@@ -132,7 +132,7 @@
 |tripid    |int |trip's ID|
 
 ## `POST` usertrip
-User story:
+* User story:
   * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
 * HTTP mapping: `/api/trip/usertrips`
 * Returns
@@ -142,6 +142,81 @@ User story:
 | ----------- |:-----:|:-------------:|
 |username   |String | username|
 |password   |String |password|
+
+## `POST` usertripstatus
+* Administrator story:
+  * As an administrator, I would like to see the trip that a user has added with a certain trip status.
+* HTTP mapping: `/api/trip/usertripstatus`
+* Returns
+  * Array of JSON Objects - includes following fields
+    * userid (User's ID)
+    * username (User username)
+    * userrole (User role - Driver or Passenger)
+    * startlocation (Start location of trip)
+    * stops (Stops of trip currently on)
+    * tripid (ID of trip that user added)
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String | Admin username|
+|password   |String |Admin password|
+|status   |Integer |Trip status|
+|role   |String |User role (Driver or Passenger)|
+
+  * Note: Status 0 for ongoing, status 1 for planned, status 2 for completed.
+
+## `POST` findtripstatus
+* Administrator story:
+  * As an administrator, I would like to see all of the trips that have a certain status.
+* HTTP mapping: `/api/trip/findtripstatus`
+* Returns
+  * Array of JSON Objects - ATrip (see ATrip entity)
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String | Admin username|
+|password   |String |Admin password|
+|status   |Integer |Trip status|
+
+  * Note: Status 0 for ongoing, status 1 for planned, status 2 for completed.
+
+## `POST` ranking
+Administrator story:
+  * As an administrator, I would like to see the ranking of users based on the number of trips completed.
+* HTTP mapping: `/api/trip/ranking`
+* Returns
+  * Array of JSON Objects - includes following fields
+    * userid (User's ID)
+    * username (User username)
+    * userrole (User role - Driver or Passenger)
+    * tripnumber (Number of trips user has been on in time period)
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String | Admin username|
+|password   |String |Admin password|
+|startdate   |Long |UNIX Time Stamp|
+|enddate   |Long |UNIX Time Stamp|
+|role   |String |User role (Driver or Passenger)|
+
+  * Note: Times are implemented as UNIX Time Stamp, to get overall ranking, use a small number for startdate (0) and a large one for enddate (above 3 billion).
+
+## `POST` popularroute
+* Administrator story:
+  * As an administrator, I would like to see the most popular trips from start location to a single stop.
+* HTTP mapping: `/api/trip/popularroute`
+* Returns
+  * Array of Strings format <start-to-stop>:<number-of-trips-with-start-and-stop-similar>
+    * i.e. Montreal - Toronto:4 
+
+|Parameters   |Type   | Description   |          
+| ----------- |:-----:|:-------------:|
+|username   |String | Admin username|
+|password   |String |Admin password|
+|startdate   |Long |UNIX Time Stamp|
+|enddate   |Long |UNIX Time Stamp|
+
+  * Note: Times are implemented as UNIX Time Stamp, to get overall ranking, use a small number for startdate (0) and a large one for enddate (above 3 billion).
 
 ## `POST` findTrip
 * User story:
