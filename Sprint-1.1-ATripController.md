@@ -206,8 +206,8 @@ Administrator story:
   * As an administrator, I would like to see the most popular trips from start location to a single stop.
 * HTTP mapping: `/api/trip/popularroute`
 * Returns
-  * Array of Strings format <start-to-stop>:<number-of-trips-with-start-and-stop-similar>
-    * i.e. Montreal - Toronto:4 
+  * Array of Strings format <start-to-stop>;<number-of-trips-with-start-and-stop-similar>
+    * i.e. Montreal - Toronto;4 
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
