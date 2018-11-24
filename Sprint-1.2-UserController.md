@@ -51,7 +51,7 @@
   * As a user, I would like to login and verify my role.
 * HTTP mapping: `/api/user/login`
 * Returns
-  * Success: Role (200 status code)
+  * Success: Role (200 Status Code)
   * Failure: ""
 
 |Parameters   |Type   | Description   |          
