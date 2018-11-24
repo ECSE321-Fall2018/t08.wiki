@@ -3,9 +3,9 @@
 ## `POST` createVehicle
 * User story:
   * As a driver, I would like to give passengers details about my vehicle to ensure they can recognize the correct vehicle.
-* http mapping: `/api/vehicle/create`
+* HTTP mapping: `/api/vehicle/create`
 * Returns
-  * success: "{model} created!" (status code 200)
+  * success: "{model} created!" (200 Status Code)
   * Failure: "Vehicle could not be created. Driver may already have vehicle."
 
 |Parameters   |Type   | Description   |          
@@ -20,9 +20,9 @@
 ## `GET` getVehicle
 * User story:
   * As a user, I would like to be able to find a vehicle from its ID so I can manage things if needed. 
-* http mapping: `/api/vehicle/vehicles/{id}`
+* HTTP mapping: `/api/vehicle/vehicles/{id}`
 * Returns
-  * Success: Vehicle object (status code 200)
+  * Success: Vehicle object (200 Status Code)
   * Failure: null
 
 |Parameters   |Type   | Description   |          
@@ -32,9 +32,9 @@
 ## `POST` findVehicleForDriver
 * User story:
   * As a driver, I would like to see my vehicles to be able to manage things if needs be.
-* http mapping: `/api/vehicle/finddriver`
+* HTTP mapping: `/api/vehicle/finddriver`
 * Returns
-  * Success: Vehicle ID (200 status code)
+  * Success: Vehicle ID (200 Status Code)
   * Failure: -1
 
 |Parameters   |Type   | Description   |          
