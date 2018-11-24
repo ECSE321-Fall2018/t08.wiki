@@ -5,46 +5,52 @@
   * As a driver, I would like to create a trip so that passengers can see my trip.
 * HTTP mapping: `/api/trip/create`
 * Returns
-  * success: "Trip created starting at {startLocation} !"
-  * fail: "Unable to create trip."
+  * Success: "Trip created starting at {startLocation}!" (200 Status Code)
+  * Failure: "Unable to create trip." 
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
+|status         |Integer |trip status|
 |cost         |String |cost of trip|
-|startDate    |Long    |trip beginning date (UNIX Time Stamp)|
-|endDate      |Long    |trip ending date (Unix Time Stamp)|
+|startDate   |Long |UNIX Time Stamp|
+|endDate   |Long |UNIX Time Stamp|
 |startLocation|String |trip start location|
 |stops        |String |stops in the trip|
 |vehicleid    |int    |vehicle's ID number|
 |driveruser   |String |driver's username|
 |driverpass   |String |driver's password|
 
+  * Note: Status 0 for ongoing, status 1 for planned, status 2 for completed.
+  * Note: Times are implemented as UNIX Time Stamp (in seconds).
+
 ## `POST` modifyTrip
 * User story:
   * As a driver, I would like to modify a trip so that passengers can see updates.
 * HTTP mapping: `/api/trip/modify`
 * Returns
-  * success: Modified ATrip object
-  * failure: null
+  * Success: Modified ATrip object (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
 |tripid       |int |trip id|
 |cost         |String |cost of trip|
-|startDate    |Long    |trip beginning date (UNIX Time Stamp)|
-|endDate      |Long    |trip ending date (UNIX Time Stamp)|
+|startDate   |Long |UNIX Time Stamp|
+|endDate   |Long |UNIX Time Stamp|
 |startLocation|String |trip start location|
 |stops        |String |stops in the trip|
 |driveruser   |String |driver's username|
 |driverpass   |String |driver's password|
+
+  * Note: Times are implemented as UNIX Time Stamp (in seconds).
 
 ## `POST` getUnfilteredTripsList
 * User story:
   * As an administrator, I would like to get a list of every trip so that I can manage them. 
 * HTTP mapping: `/api/trip/utripslist`
 * Returns
-  * list of users OR
-  * list of trips
+  * Success: list of ATrip objects (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -56,7 +62,8 @@
   * As a user, I would like to get a trip based on its ID to be able to obtain information.
 * HTTP mapping: `/api/trip/trips/{id}`
 * Returns
-  * ATrip object
+  * Success: ATrip object (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -64,10 +71,11 @@
 
 ## `POST` selectTrip
 * User story:
-  * As a passenger, I would like to choose a trip to be able to be on said trip. 
+  * As a passenger, I would like to choose a trip to be able to join a trip.
 * HTTP mapping: `/api/trip/select`
 * Returns
-  * "Passenger {username} selected this trip."
+  * Success: "Passenger {username} selected this trip." (200 Status Code)
+  * Failure: Error message
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -80,9 +88,8 @@
   * As a passenger or driver, I would like to cancel a trip I've selected so I can have more freedom in my choices. 
 * HTTP mapping: `/api/trip/cancel`
 * Returns
-  * "User or trip does not exist." OR
-  * "Unable to authenticate user to cancel trip." OR
-  * "Trip " {aTripID} "deleted"
+  * Success: "" (200 Status Code)
+  * Failure: Error message
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -96,11 +103,8 @@
   * Trip Status: 0 - Ongoing, 1 - Planned, 2 - Completed
 * HTTP mapping: `/api/trip/status`
 * Returns
-  * "User or trip does not exist." OR
-  * "Unable to authenticate user to change trip status." OR
-  * "Only a driver can change the status of a trip." OR
-  * "Driver can only change status of their own trip." OR
-  * "Trip status changed successfully."
+  * Success: "" (200 Status Code)
+  * Failure: Error message
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -111,10 +115,11 @@
 
 ## `POST` passengerOnTrip
 * User story:
-  * As an administrator, I would like to see on which trip a particular passenger is on so I can manage things if needed. 
+  * As an administrator, I would like to see all the passengers on a certain trip.
 * HTTP mapping: `/api/trip/passengers`
 * Returns
-  * passenger's ID
+  * Success: List of passenger user IDs (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -122,10 +127,11 @@
 
 ## `POST` driverOnTrip
 * User story:
-  * As a user, I would like to see on which trip a particular driver is in charge of so I can manage things if needed. 
+  * As a user, I would like to see the driver on a certain trip.
 * HTTP mapping: `/api/trip/driver`
 * Returns
-  * driver's ID
+  * Success: Driver's user ID (200 Status Code)
+  * Failure: -1
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -136,7 +142,8 @@
   * As a user, I would like to see all the trips associated with my account so that I can manage these trips.
 * HTTP mapping: `/api/trip/usertrips`
 * Returns
-  * List of Trip Ids
+  * Success: List of Trip Ids (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -148,13 +155,14 @@
   * As an administrator, I would like to see the trip that a user has added with a certain trip status.
 * HTTP mapping: `/api/trip/usertripstatus`
 * Returns
-  * Array of JSON Objects - includes following fields
+  * Success: Array of JSON Objects - includes following fields (200 Status Code)
     * userid (User's ID)
     * username (User username)
     * userrole (User role - Driver or Passenger)
     * startlocation (Start location of trip)
     * stops (Stops of trip currently on)
     * tripid (ID of trip that user added)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -170,7 +178,8 @@
   * As an administrator, I would like to see all of the trips that have a certain status.
 * HTTP mapping: `/api/trip/findtripstatus`
 * Returns
-  * Array of JSON Objects - ATrip (see ATrip entity)
+  * Success: Array of JSON Objects - ATrip (see ATrip entity) (200 Status Code)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -185,11 +194,12 @@ Administrator story:
   * As an administrator, I would like to see the ranking of users based on the number of trips completed.
 * HTTP mapping: `/api/trip/ranking`
 * Returns
-  * Array of JSON Objects - includes following fields
+  * Success: Array of JSON Objects - includes following fields (200 Status Code)
     * userid (User's ID)
     * username (User username)
     * userrole (User role - Driver or Passenger)
     * tripnumber (Number of trips user has been on in time period)
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -206,8 +216,9 @@ Administrator story:
   * As an administrator, I would like to see the most popular trips from start location to a single stop.
 * HTTP mapping: `/api/trip/popularroute`
 * Returns
-  * Array of Strings format <start-to-stop>;<number-of-trips-with-start-and-stop-similar>
+  * Success: Array of Strings format <start-to-stop>;<number-of-trips-with-start-and-stop-similar> (200 Status Code)
     * i.e. Montreal - Toronto;4 
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
@@ -223,7 +234,8 @@ Administrator story:
   * As a user, I would like to find a trip so that I can take it.
 * HTTP mapping: `/api/trip/find`
 * Returns
-  * a list of trip IDs
+  * Success: List of Trip IDs
+  * Failure: null
 
 |Parameters   |Type   | Description   |          
 | ----------- |:-----:|:-------------:|
