@@ -5,7 +5,7 @@
   * As a driver, I would like to give passengers details about my vehicle to ensure they can recognize the correct vehicle.
 * HTTP mapping: `/api/vehicle/create`
 * Returns
-  * success: "{model} created!" (200 Status Code)
+  * Success: "{model} created!" (200 Status Code)
   * Failure: "Vehicle could not be created. Driver may already have vehicle."
 
 |Parameters   |Type   | Description   |          
