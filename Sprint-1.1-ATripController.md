@@ -234,7 +234,7 @@ Administrator story:
   * As a user, I would like to find a trip so that I can take it.
 * HTTP mapping: `/api/trip/find`
 * Returns
-  * Success: List of Trip IDs
+  * Success: List of Trip IDs (200 Status Code)
   * Failure: null
 
 |Parameters   |Type   | Description   |          
