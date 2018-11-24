@@ -19,7 +19,7 @@
 ## `POST` updateUser
 * User story:
   * As an user, I would like to update my profile so that I can change my credentials/role.
-* http mapping: `/api/user/update`
+* HTTP mapping: `/api/user/update`
 * Returns
   * Success: Updated User Object (200 Status Code)
   * Failure: null
@@ -36,7 +36,7 @@
 ## `POST` authenticateUser
 * User story:
   * As a user, I would like to have my own private account so my information/history of trips remain confidential.
-* http mapping: `/api/user/authenticate`
+* HTTP mapping: `/api/user/authenticate`
 * Returns
   * Success: User ID (200 Status Code)
   * Failure: -1 
@@ -64,7 +64,7 @@
   * As a user, I would like to have my own private account so my information/history of trips remain confidential.
 * HTTP mapping: `/api/user/authorize`
 * Returns
-  * Success: User ID (200 status code)
+  * Success: User ID (200 Status Code)
   * Failure: -1
 
 |Parameters   |Type   | Description   |          
