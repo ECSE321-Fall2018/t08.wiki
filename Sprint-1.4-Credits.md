@@ -21,18 +21,18 @@
 
 ### Set up and Initialization (Cyril Yared)
 * Springboot dependencies _#6_
-* ravis CI and Heroku deployment _#3_
+* Travis CI and Heroku deployment _#3_
 * POM.xml for Maven (adding PostGres dependency) _#4_
 
 ### Domain Model Design with UML Lab (class diagram)
-* class diagram drawn following directives from requirements pdf of sprint 1 (Tianhan Jiang) _#10, #22_
-* generate code from diagram and implement fixes (Tianhan Jiang) _#14_
-* simplification of class diagram, reduced to 3 entities (Lyon Zhao) _#75_
-* formatting entities (Helene Ma Yang) _#63_
+* Class diagram drawn following directives from requirements pdf of sprint 1 (Tianhan Jiang) _#10, #22_
+* Generate code from diagram and implement fixes (Tianhan Jiang) _#14_
+* Simplification of class diagram, reduced to 3 entities (Lyon Zhao) _#75_
+* Formatting entities (Helene Ma Yang) _#63_
 
 ### Organizing Repository
 * RESTful (Cyril Yared) _#39_
-* building entity repository (Cyril Yared) _#43_
+* Building entity repository (Cyril Yared) _#43_
 
 ### Create Controller and Repository for MVC _#43_
 * User (Cyril Yared) _#46, #40_
